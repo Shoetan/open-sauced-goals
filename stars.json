@@ -1,9 +1,9 @@
 [
   {
     "full_name": "learntocloud/learn-to-cloud-app",
-    "stargazers_count": 1176,
+    "stargazers_count": 1190,
     "open_issues_count": 19,
-    "forks_count": 31
+    "forks_count": 32
   },
   {
     "full_name": "DroidPrezzo/ai-chatbot-security",
@@ -19,21 +19,21 @@
   },
   {
     "full_name": "zhanymkanov/fastapi-best-practices",
-    "stargazers_count": 18380,
+    "stargazers_count": 18393,
     "open_issues_count": 17,
-    "forks_count": 1336
+    "forks_count": 1339
   },
   {
     "full_name": "Shubhamsaboo/awesome-llm-apps",
-    "stargazers_count": 147209,
-    "open_issues_count": 66,
-    "forks_count": 21741
+    "stargazers_count": 147640,
+    "open_issues_count": 74,
+    "forks_count": 21810
   },
   {
     "full_name": "golang-standards/project-layout",
-    "stargazers_count": 56757,
+    "stargazers_count": 56761,
     "open_issues_count": 93,
-    "forks_count": 5410
+    "forks_count": 5405
   },
   {
     "full_name": "x-sushant-x/Rate-Shield",
@@ -49,9 +49,9 @@
   },
   {
     "full_name": "systemdesign42/system-design-academy",
-    "stargazers_count": 30023,
+    "stargazers_count": 30035,
     "open_issues_count": 0,
-    "forks_count": 3931
+    "forks_count": 3932
   },
   {
     "full_name": "starkware-bitcoin/shinigami",
@@ -61,15 +61,15 @@
   },
   {
     "full_name": "practical-tutorials/project-based-learning",
-    "stargazers_count": 291194,
+    "stargazers_count": 291375,
     "open_issues_count": 217,
-    "forks_count": 36920
+    "forks_count": 36907
   },
   {
     "full_name": "microsoft/generative-ai-for-beginners",
-    "stargazers_count": 125073,
-    "open_issues_count": 6,
-    "forks_count": 67614
+    "stargazers_count": 125213,
+    "open_issues_count": 5,
+    "forks_count": 67719
   },
   {
     "full_name": "hyli-org/hyli",
@@ -87,13 +87,13 @@
     "full_name": "CodingChallengesFYI/SharedSolutions",
     "stargazers_count": 3797,
     "open_issues_count": 29,
-    "forks_count": 765
+    "forks_count": 764
   },
   {
     "full_name": "codecrafters-io/build-your-own-x",
-    "stargazers_count": 568072,
-    "open_issues_count": 657,
-    "forks_count": 53062
+    "stargazers_count": 568689,
+    "open_issues_count": 660,
+    "forks_count": 53092
   },
   {
     "full_name": "EddieHubCommunity/RepoRater",
@@ -103,80 +103,80 @@
   },
   {
     "full_name": "illacloud/illa-builder",
-    "stargazers_count": 12372,
-    "open_issues_count": 44,
+    "stargazers_count": 12368,
+    "open_issues_count": 43,
     "forks_count": 1205
   },
   {
     "full_name": "stenciljs/core",
-    "stargazers_count": 13165,
-    "open_issues_count": 187,
+    "stargazers_count": 13167,
+    "open_issues_count": 189,
     "forks_count": 871
   },
   {
     "full_name": "calcom/cal.diy",
-    "stargazers_count": 50663,
-    "open_issues_count": 1709,
-    "forks_count": 15854
+    "stargazers_count": 50748,
+    "open_issues_count": 1725,
+    "forks_count": 15882
   },
   {
     "full_name": "go-gorm/gorm",
-    "stargazers_count": 40018,
-    "open_issues_count": 581,
-    "forks_count": 4260
+    "stargazers_count": 40022,
+    "open_issues_count": 584,
+    "forks_count": 4258
   },
   {
     "full_name": "SigNoz/signoz",
-    "stargazers_count": 32803,
-    "open_issues_count": 1666,
-    "forks_count": 2643
+    "stargazers_count": 32833,
+    "open_issues_count": 1687,
+    "forks_count": 2651
   },
   {
     "full_name": "makeplane/plane",
-    "stargazers_count": 63916,
-    "open_issues_count": 1243,
-    "forks_count": 6655
+    "stargazers_count": 64126,
+    "open_issues_count": 1254,
+    "forks_count": 6711
   },
   {
     "full_name": "medusajs/medusa",
-    "stargazers_count": 37701,
-    "open_issues_count": 152,
-    "forks_count": 5612
+    "stargazers_count": 37749,
+    "open_issues_count": 151,
+    "forks_count": 5621
   },
   {
     "full_name": "mattermost/mattermost",
-    "stargazers_count": 39827,
-    "open_issues_count": 1154,
-    "forks_count": 9156
+    "stargazers_count": 39839,
+    "open_issues_count": 1163,
+    "forks_count": 9159
   },
   {
     "full_name": "avgupta456/github-trends",
-    "stargazers_count": 15910,
+    "stargazers_count": 15908,
     "open_issues_count": 46,
     "forks_count": 117
   },
   {
     "full_name": "JohnCrickett/SystemDesign",
-    "stargazers_count": 632,
+    "stargazers_count": 633,
     "open_issues_count": 0,
     "forks_count": 88
   },
   {
     "full_name": "avelino/awesome-go",
-    "stargazers_count": 198390,
-    "open_issues_count": 98,
-    "forks_count": 13915
+    "stargazers_count": 198977,
+    "open_issues_count": 96,
+    "forks_count": 13914
   },
   {
     "full_name": "gin-gonic/gin",
-    "stargazers_count": 89756,
-    "open_issues_count": 846,
-    "forks_count": 8857
+    "stargazers_count": 89779,
+    "open_issues_count": 850,
+    "forks_count": 8856
   },
   {
     "full_name": "golang/go",
-    "stargazers_count": 139559,
-    "open_issues_count": 10088,
-    "forks_count": 20111
+    "stargazers_count": 139514,
+    "open_issues_count": 10105,
+    "forks_count": 20121
   }
 ]
